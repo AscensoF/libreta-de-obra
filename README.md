@@ -4,8 +4,6 @@ Aplicación para el móvil con la que un profesional de reformas prepara y enví
 
 *Mobile app that lets tradespeople dictate a job on site and send the quote before leaving.*
 
-**[Abrir la versión de prueba](https://libreta-obra.vercel.app/)** (solo con datos inventados)
-
 ![Libreta Obra en el móvil](./obra-00-hero-showcase.png)
 
 ## El problema
